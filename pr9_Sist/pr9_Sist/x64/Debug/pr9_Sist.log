@@ -1,0 +1,4 @@
+﻿  Source.cpp
+C:\Users\qqwert\Desktop\Новая папка (2)\pr9_Sist\pr9_Sist\Source.cpp(46,10): warning C4311: приведение типов: усечение указателя из "HANDLE" в "int"
+C:\Users\qqwert\Desktop\Новая папка (2)\pr9_Sist\pr9_Sist\Source.cpp(46,10): warning C4302: приведение типов: усечение из "HANDLE" к "int"
+  pr9_Sist.vcxproj -> C:\Users\qqwert\Desktop\Новая папка (2)\pr9_Sist\x64\Debug\pr9_Sist.exe

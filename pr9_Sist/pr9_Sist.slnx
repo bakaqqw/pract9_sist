@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="pr9_Sist/pr9_Sist.vcxproj" />
+  <Project Path="pr9_Sist2/pr9_Sist2.vcxproj" />
+</Solution>
